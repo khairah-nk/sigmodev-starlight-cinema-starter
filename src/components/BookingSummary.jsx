@@ -3,6 +3,8 @@ function getSubtotal(items) {
 }
 
 function applyMemberDiscount(member, subtotal) {
+  console.log('member', member)
+  console.log('subtotal', subtotal)
   if (member.role.toLowerCase() === 'gold member') {
     return subtotal - subtotal * 10 / 100
   }
